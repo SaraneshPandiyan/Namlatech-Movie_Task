@@ -6,7 +6,7 @@ import {
   discoverByLanguage,
 } from "../services/tmdbApi";
 
-const COLLECTION_ID = 1241;
+const COLLECTION_ID = 10;
 
 export default function Home() {
   const [movies, setMovies] = useState([]);
